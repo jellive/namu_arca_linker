@@ -36,7 +36,7 @@
     "@playwright/test": "^1.66.1",
     "@stryker-mutator/core": "^9.6.1",
     "@stryker-mutator/vitest-runner": "^9.6.1",
-    "@types/chrome": "^0.1.43",
+    "@types/chrome": "^0.3.10",
     "@vitest/coverage-v8": "^4.1.12",
     "chrome-webstore-upload-cli": "^3.5.0",
     "dotenv-cli": "^11.1.0",
