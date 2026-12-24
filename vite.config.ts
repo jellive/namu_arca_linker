@@ -27,7 +27,6 @@ export default defineConfig({
       output: {
         format: "iife",
         entryFileNames: "[name].js",
-        inlineDynamicImports: true,
       },
     },
   },
