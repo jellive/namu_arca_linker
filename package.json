@@ -43,7 +43,7 @@
     "eslint": "^9.39.5",
     "eslint-config-prettier": "^10.2.0",
     "globals": "^15.15.0",
-    "jsdom": "^28.1.0",
+    "jsdom": "^29.1.1",
     "prettier": "^3.10.3",
     "terser": "^5.51.4",
     "typescript": "^5.9.3",
